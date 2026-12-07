@@ -1,0 +1,487 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Студия красоты Зефир</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Cdefs%3E%3ClinearGradient id=%22g%22 x1=%220%22 y1=%220%22 x2=%221%22 y2=%221%22%3E%3Cstop offset=%220%22 stop-color=%22%23FDEEF3%22/%3E%3Cstop offset=%221%22 stop-color=%22%23F2B3C8%22/%3E%3C/linearGradient%3E%3ClinearGradient id=%22m%22 x1=%220%22 y1=%220%22 x2=%220%22 y2=%221%22%3E%3Cstop offset=%220%22 stop-color=%22%23FFFFFF%22/%3E%3Cstop offset=%221%22 stop-color=%22%23FBE4EB%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx=%2232%22 cy=%2232%22 r=%2232%22 fill=%22url(%23g)%22/%3E%3Cg transform=%22rotate(-8 32 36)%22%3E%3Crect x=%2212%22 y=%2225%22 width=%2240%22 height=%2227%22 rx=%2213%22 ry=%2212%22 fill=%22%23E88AA7%22 opacity=%22.28%22 transform=%22translate(0 2.5)%22/%3E%3Crect x=%2212%22 y=%2225%22 width=%2240%22 height=%2227%22 rx=%2213%22 ry=%2212%22 fill=%22url(%23m)%22/%3E%3Cellipse cx=%2223%22 cy=%2231%22 rx=%227%22 ry=%222.6%22 fill=%22%23fff%22 opacity=%22.9%22/%3E%3C/g%3E%3Cpath d=%22M48 9l1.9 5.7 5.7 1.9-5.7 1.9L48 24.2l-1.9-5.7-5.7-1.9 5.7-1.9z%22 fill=%22%23D4AF37%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          milk: '#FFFDFD', powder: '#F7D6E0', rose: '#E88AA7', 'rose-deep': '#B24E6E',
+          ink: '#2D292A', gold: '#D4AF37', blush: '#FCEFF3'
+        },
+        fontFamily: {
+          serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+          sans: ['Montserrat', 'system-ui', 'sans-serif']
+        }
+      }
+    }
+  }
+</script>
+<style>
+  /* Layout concept: soft, airy one-pager. Hero with stacked marshmallow shapes, price list as a ledger, one booking form. */
+  :root {
+    --milk: #FFFDFD; --powder: #F7D6E0; --rose: #E88AA7; --rose-deep: #B24E6E;
+    --ink: #2D292A; --ink-soft: #6B6264; --gold: #D4AF37; --blush: #FCEFF3; --line: #F1DDE3;
+    color-scheme: light;
+  }
+  html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+  body {
+    background: var(--milk); color: var(--ink);
+    font-family: Montserrat, system-ui, sans-serif; line-height: 1.6;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    padding-block: 0;
+  }
+  body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 60; background: var(--milk); }
+  h1, h2, h3, .serif { font-family: "Cormorant Garamond", Georgia, serif; text-wrap: balance; }
+  .wrap { max-width: 1120px; margin-inline: auto; }
+  .eyebrow { font-size: .72rem; letter-spacing: .18em; text-transform: uppercase; color: var(--rose-deep); font-weight: 600; }
+  a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; border-radius: 999px; padding: .85rem 1.5rem; font-weight: 600; font-size: .92rem; transition: transform .25s ease, background-color .25s ease, box-shadow .25s ease, border-color .25s ease; cursor: pointer; border: 1.5px solid transparent; }
+  .btn-primary { background: var(--rose); color: var(--ink); box-shadow: 0 8px 22px -10px rgba(232,138,167,.9); }
+  .btn-primary:hover { transform: translateY(-2px); background: #E27B9B; box-shadow: 0 14px 26px -12px rgba(232,138,167,1); }
+  .btn-ghost { border-color: var(--ink); color: var(--ink); background: transparent; }
+  .btn-ghost:hover { background: var(--ink); color: var(--milk); }
+
+  header.site { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 50; background: rgba(255,253,253,.9); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); margin-inline: calc(-1 * max(16px, env(safe-area-inset-left, 0px))); padding-inline: max(16px, env(safe-area-inset-left, 0px)); }
+  .nav-link { position: relative; font-size: .9rem; font-weight: 500; padding-block: .25rem; }
+  .nav-link::after { content: ""; position: absolute; left: 0; bottom: -2px; height: 1.5px; width: 0; background: var(--gold); transition: width .3s ease; }
+  .nav-link:hover::after { width: 100%; }
+
+  /* marshmallows */
+  .mallow { position: absolute; border-radius: 38% 38% 36% 36% / 30% 30% 34% 34%; box-shadow: inset 0 -14px 22px -8px rgba(178,78,110,.18), inset 0 10px 18px -6px rgba(255,255,255,.95), 0 24px 40px -22px rgba(178,78,110,.55); }
+  .mallow.pink { background: linear-gradient(160deg, #FBE4EB 0%, #F4BFD0 100%); }
+  .mallow.white { background: linear-gradient(160deg, #FFFFFF 0%, #FBEFF3 100%); }
+  .mallow.deep { background: linear-gradient(160deg, #F2A3BB 0%, #E88AA7 100%); }
+  .float-a { animation: floatA 7s ease-in-out infinite; }
+  .float-b { animation: floatB 9s ease-in-out infinite; }
+  @keyframes floatA { 0%,100% { transform: translateY(0) rotate(var(--r,0deg)); } 50% { transform: translateY(-10px) rotate(calc(var(--r,0deg) + 2deg)); } }
+  @keyframes floatB { 0%,100% { transform: translateY(0) rotate(var(--r,0deg)); } 50% { transform: translateY(8px) rotate(calc(var(--r,0deg) - 2deg)); } }
+  .rise { animation: rise .8s cubic-bezier(.2,.7,.2,1) backwards; }
+  .d1 { animation-delay: .08s; } .d2 { animation-delay: .16s; } .d3 { animation-delay: .24s; } .d4 { animation-delay: .32s; }
+  @keyframes rise { from { transform: translateY(14px); } to { transform: none; } }
+
+  .chip { display: inline-flex; align-items: center; gap: .55rem; background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: .5rem .95rem .5rem .6rem; font-size: .82rem; font-weight: 500; }
+  .chip svg { width: 28px; height: 28px; padding: 6px; border-radius: 50%; background: var(--blush); color: var(--rose-deep); flex: none; }
+
+  .tab { padding: .6rem 1.15rem; border-radius: 999px; font-size: .88rem; font-weight: 500; border: 1.5px solid var(--line); background: #fff; cursor: pointer; transition: all .25s ease; }
+  .tab:hover { border-color: var(--rose); }
+  .tab[aria-selected="true"] { background: var(--ink); color: var(--milk); border-color: var(--ink); }
+
+  .price-row { display: grid; grid-template-columns: 1fr auto auto; gap: .5rem 1.25rem; align-items: center; padding: 1.1rem 0; border-bottom: 1px dashed #E9CBD5; }
+  .price-row:last-child { border-bottom: 0; }
+  .price-row .dots { display: none; }
+  .price { font-family: "Cormorant Garamond", serif; font-weight: 700; font-size: 1.5rem; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .pick { font-size: .8rem; font-weight: 600; padding: .5rem 1.05rem; border-radius: 999px; background: var(--blush); color: var(--ink); border: 1.5px solid var(--powder); cursor: pointer; transition: all .25s ease; }
+  .pick:hover { background: var(--rose); border-color: var(--rose); }
+  @media (max-width: 560px) {
+    .price-row { grid-template-columns: 1fr auto; }
+    .price-row .pick { grid-column: 1 / -1; justify-self: start; }
+  }
+  .fade-swap { animation: rise .45s ease backwards; }
+
+  .card { background: #fff; border: 1px solid var(--line); border-radius: 28px; }
+  .perk { transition: transform .3s ease, box-shadow .3s ease; }
+  .perk:hover { transform: translateY(-4px); box-shadow: 0 22px 34px -24px rgba(178,78,110,.6); }
+
+  .field label, .field legend { display: block; font-size: .78rem; font-weight: 600; letter-spacing: .04em; margin-bottom: .35rem; color: var(--ink); }
+  .input { width: 100%; background: #fff; border: 1.5px solid #EBD3DB; border-radius: 14px; padding: .8rem 1rem; font: inherit; font-size: .95rem; color: var(--ink); transition: border-color .2s ease, box-shadow .2s ease; }
+  .input:focus { outline: none; border-color: var(--rose); box-shadow: 0 0 0 4px rgba(232,138,167,.22); }
+  .input.invalid { border-color: #C0392B; }
+  .paw { display: flex; align-items: center; gap: .75rem; padding: .85rem 1rem; border: 1.5px dashed var(--rose); border-radius: 14px; background: var(--blush); cursor: pointer; }
+  .paw input { width: 20px; height: 20px; accent-color: var(--rose-deep); flex: none; }
+
+  .star { color: var(--gold); }
+  details > summary { list-style: none; }
+  details > summary::-webkit-details-marker { display: none; }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .float-a, .float-b, .rise, .fade-swap { animation: none !important; }
+    * { transition-duration: .01ms !important; }
+  }
+</style>
+
+<header class="site">
+  <div class="wrap flex items-center justify-between gap-4 py-3">
+    <a href="#top" class="flex items-center gap-2.5" aria-label="Зефир — на главную">
+      <img src="data:image/png;base64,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bYPB4F1ve8crX/aK/toaEa+3mu/7pw9/7AufGQyHDzv88Mee/Lhbbrl59003EtHZZ5z1zre+fdTv8yTpD4dv+qu3f/fHFwM49uFHz8/P33DTr9M0JcYypXbt3Lm4efGa3df3B/3RKPuj0/7wXX/+jkar/eNLfvzC17xybmZ2rK4NrHc7X/v4Z486/IjHP+9ZjXqd5ywEoqWVlc9+4J8u+dlln/zS/92xuE1CpUmyaX7+7nvvESIRgjcbzSzLRtnovW/732ee/sLu2roQXOfKl2e8YCtJuJul/qd4x/l/RhToeB2RemaVknZ6u+Y0TRhjnIt79u3bc/eeA8tLN9504zv/8b27b/r1Ix728Leed8FLXvCiYbcLxhpzc5/758+/558+NNNuH3vU0V/46CfOfP4Zf/jM37929y9X1g7+/NqrjzzssMeccCJn9I73/N03v/ud2fbMqU9+6uc//LGXveRsNRz8+GeXNZtNpdRn3v+R1553wZGLW390+aULc/OXX/WLWpo88QlPagrxR6e/cO3gwTvv3jM3O9tqNr/4wQuf+PjflqPRi884MyHafdONmxc2EaOP/d17n/uc59155+1bNy/2Bn0iliaJVOqCP37NW95wwWMf+eirdl/HOa+l6U9/8bNnPumpi1sWs2w0gfdRtcg4otQDK+QFp5B6QxAIhKlvViqOMd6ApZRSyqTVeu9FH37y6c957tlnvujVZ1986U+3L279g9979jOf9nSepIyxeq127913Xfj5T29e2NQfDt76+jcedsLxrN+ffdiul5z+wl6/N9tuf+nfv8G4uPKaq7753e9s3bKYSXnui1/enplho9FDtu2YRB/EALWy/Nxnn/a0JzxpZW1165Yt//yNr91zx+3btiw++oSTkyTJpOz3+4dt3/GEx/7WqNdb3LEzJfrpL66opbVur7d5YeGU334S9XqvP/ucC9/57lqaSqXWNtbPPO0P/+T8N5/8iGPPesnZb37V69Y3Nhr1+sH19a//13+Ien3izlquaagkwvAMtcDL633nOd0i7A1VzSLSMYds3ySauuREajQ89clPW5ibbzabYPj1LTdfcc1VH/j4hR/7/GdefsaZ55/zGt5qfe9HF+9fWtq0sNButn52zVU333FbNsqSev3W225p1BtCiDvvvquzsvzjKy4djoZZlm1f3HrUQ48cdrq12ZnhaGhvDEo9/QlP/s8f/nctSQ+sLF9xzVUvfN7pav1gf9DPs6lJkvZ6vdb8/LXXXfOqN5+/tLqyeWFTr99PRJJlmYJSg8HS6spgOOREAFqNptxY73S7DSmf8ZRTPvqFTx9cX6/XatfcuFv2e4J4JfwdjJXIIviTLAb4CxTNzuFhafv5v05mQ3cszQsQ51m//4LT/uAFLzgj7w7ElPrIJy688HOf5px/4OMX9nq9v/yrv7vuxl8RH8cLH/rUx5VSxDkxVqvVZtszCugPhweWl27bc1eaJKMsW5ifb7fbEmpMMdZ+cSIm5cMf+tBGvSGhANy5925GY4ZUfo6UsrVp8y9+ccU5bz6fE514/KNuueN2jQ3AJrwqNmnzogTnQnCl1Pzs3K6dD3lg6ZdJkiyvrHZ7vXpaU0pVQHgR0G2ALcYAC/x11gQZHZvD5EiKiLqTqSXKlFIFS6Lf7aLTGXuPSXL+q173o8svveHmm3Zu3/7lf//6q856aZZleSw8Pzf3kXe+e7Y9w4glIslHQwjBOd++uHVpZVmIBFBpkgjOsyzz22Ql52fm6rUalGLE+oO+fo6Careal1z6k9f9rz/r9Lr//NFPXvqzy6+9YffszGxpu5v8/mfbM0opTpTJTElJNbfjQrjfNsoYefCpCIDFuRuo0lo7zmFvtNujfl8pmRORistmWZa22o885tird18/0273Bv3b77pzptXOB1hJ9bjHnDi3uJWNRtP0klL5C+LEAQguOt3ucDgUQthd4E018vxYu9XS94R6rb7nnnvOe8dbR9noU+/54JN+91n/+YPv6RFVJLLMg8XhaEScpFLtVqteqysV4dIEUv/+hqd+igBnjsYWfDgL7K/SNtUovg5AiOSSyy/p9rq1eiMb56gmC1ApIup2x4A6gEa9cfhhu6SUaZIeWFm64ZabssFgfe1gb6PT3VjvrK8zgHPBavUdW7dJmaVpemBleWllJRHCNUJgjHG+tr7eHw7zEsmHH/7QousmGNIk2b98QCn16X/48O+e8nS5siw4t8Xo/Tx8xhn1+v39y0tpkg5Hw4ftOqLRbjtYTLAyzGi8ZOglO3riWmTGC5FHuz9ToAI/DIN6/q6UqjUb19+w+4zXnvOX739PbzhoLWxKE1FgMe0ti3vvuuOyq34+02oPhsOtm7ccd/Qxjz/hpFqtRkRZJv/tO99OWq3Z9kwtTVqtVnv7jh9c+tP3f/yjQ6In/dbjs0zWarXllZVrb9idNFtyOIKCJoxG2WhIae2WO24fDAZKysXNmx9/wsmjfo9EopQiRpmUszOzn3v/R57ylFPWlpdFWptgj+CcN+p1Lrj1TohIKYyyUb3VuuuevXvu2duo15VSz3rKKR5HEIGWc6V6HXBbCKLQSwz1aIRX5c7SHvMrX0yKvIa9/nHHHv/KF531+a99+azX/vG3vvOt/SsrgotaWhtJ+bMrLnvD29+ytr6eJMny6sp5r3jV7MLCySeceOoTn/LA0v4tmzZ/6/vffdd7/vb2vXevrK39+rbb/vGD73vN2970xa9/bW3fvtOe8fvHHnX0wbW1dqv12a/8y/rqqti2pV6v50hLXuSfbtveXTv41f/4VrvdOrC6cuZpp+88bBcYW11evuPuPa1msz8YPPLoY4552FFL++5ptNqD9fWbbr+1UW8wxur1+tLqyvrGBhntGNhwNOKNxsLCpo3Oxgc/8wml1OrawSee/LhnPu13+p2OGFd5RFkbMAV0Eers7NFAo/4te4MUVY1ZbaibWLl2T5N0o8WFSBIQ+4cLP/LJf/l8p9s98vAjjtx1RKNRX1pevmPPXZmUY+/jnNec98pX97qdWr1+/4ED577lgutu+NX87Gx/MJibnZ1pzxxYXtr3wP2PesSxF/39+x5z/COJ0TW7r3/1Wy5YXV8XnE48/tFPefJTL7/i0utuvKFRrw+Gw6MfeuSTn/jkK6++8urd1w+Ho+ee+owP/fXfN+r1m2+/9Zw3n79v/wNpkiqlGvX6Rqfzwb/82999yikvOPfsW+66o16rK6Xq9Vqn23vzua8/7zXn7bvzjjPOe/Xq2kEhRJIkj3vUCZs3bbruht233HVHlmWPOPLhn37PB3ftfMig35/sfwiVD007wLtZZjjdtp1zEmtThSVfRyBfsRg5zCiduEVGaSvJbETE/+J/vuX3n37qV7/975dffeX1N/5qMBgIwVut9rbFrY8/8aSXn3HWSSecNMhxxcFw59ZtX/zIxz/2hc9+7ycXL6+udrrdXq+3Y9v2l57+wle/+OU7duzod7oMeOwJJ335ok994JMXXXn9tVf+8rrLr/r5/Px8vVaTUtZrtTvu3nPldde22+2HHf7Q5//ec859ycsJjAHZKJubmdu5bYdSihHjRKsH1+ZmZrPhoNlsnvyox3DiYODEVw6ubpqbh1L6ZG3U6pdd/YuVg6utZmvn1u1P+x9PuOCV527bstjr9SZYImLF8Ebe2ZNudkbLOIf6N99t1QfYzeKmNc2TLtQsVJRuc0CgqUMpqGarzYRYW156YOnA2vq6lLLRaDxk244t27cxKXvdrsjLTxmUQpImSbO1emD/nnv29vq9mVZ7187D5hcXVb83GAxzyE4q1Ww2Ged33nXnffsfWNiy5SeX/OQ9F31kbnYWwEf/5t2b5hcYwxGH7ZrfvDjsbBTRheC82KtyGmJO4ElEoqA0WhuTUgnBl1dXn/+6P17vbKxtrF/winNf9qIX33bbLbU03bVj57btO7NBfzgcBkcLDlCImMySXZVjKpolJpXZ0zesIFCBwEL8bZ0ooI0naXQaTrzX6TBirWbz6CMfPhbAUUpmWW9tnYgJLgoxZ85JZtno4OpMs3XCIx/NODGFbDTsra5yzgUfA6yc836vxxg78rBdR+46nM3NX3/9tQqKiKSUO7dte8QjH8O6nVGWdQ+uionqCRQy+AXzzGCuYIbbAk9bd+5cnJ0hLrLhsLO+lhe4VJBtQBzj0GhNfsobma3tEa0gKuxkIclKIUkPMudAMYqCc0ZMSpllEsCkzJw45y6VmRgJLqSUWbdbcLy5ECYdnDjnYKw/HGZZVuc807zqfn+Qra8NhwPOhRAi1qxHr860BM/YWJpTd32zXq/X6Qgu8sVarp7il1OqgHo4YSX3NtSzRB69gRbGDccQKE8IUu2IFTVXY+0Ysz2h+ez5ePLpma4pIQZijHNK5xeWVlYKDGL74tak1aYChQJKWkcwkNOUVymVtmcHw8FGtyOEADA3M5vMzQsueCFU5E/QwywDMEOuQG+LWMcvMICJd7zxTYweJOeVLJ6u41sWSjU+hTWHMO1Jzejkau3vGFdU6Nut4OKr//avn/3Kl3K3Pk3S2/bcuf/++08+4aRsNKIHUWkMBqi03rj+hl++68IP7b3v3jRJBefdfu/6664+8bhHzrRaUql4AcuU4IVYl2CwoFtoncNLVKwRa74ELykbWurFI/sfWreBQ3rFJfOs50KMQEr54c984o69e7Is6/X7G53O57725Z/8/HKRpkHSCZzuS6auv1JIm63v/OD73/z+fxHRRqcjlbrkyp998RtfHQyHY32HSLmRCzQAYUQRMQh/Mjupf9OegCBYIHUZJW4Yp3qVGCZlYeOLjAtVtIIW7RAjm9cWKxwCbrztlk63Oy4bJAKwZdPmo444UipJ1QT2dRphbsl4Iu69b9/d++7lnE8ow5SI5PijHlGrpVCxDktwxSvhTYY5MXIIsAej3k17KE5b/w0rBPzdBU0tafhrXbyfivCz6o0m4yahKJODQZ/ZErXBhmHkpovAamnK09SCKgaDnjNaHnW2CmvL7b8Ku5GtBogkZGdEqJQs5QmyiCrKTlDI+TSHBFXwNsCqQ+l1O/YNEnH93gLUT1dEWK/LGgyHGAwsb9JA9H36zwhQd3U4g+zmXxHBZhjSRVRVsSimvahVl1XKu6As4xoqeDIrT6a3Yb9EViYM7pPmzr+ADJF7PS8akhxn4ejY74w4NjPAbbPSK+TPZyOWQwkNhNvvS3cQrE68D+IQqvYzM/gmZqUtytp7U9FQEBXItUBJ4BVuOeHp8VnKHgBLwEAwlIvgqVXW7GSlIjiHrnWoOl6ICGSjelGdvvZ1C0xhrA+HUMIFT8cjxOyksaaBQ3NGwKZKOLqDTp6CIcTClkqdQBDcex/EqJRUE/tL88hT4uDKMmuiSyXdHRCVpwyQOBBtYRlB6x1Oh8mbKidusJAWWFUn88H9QkQhVveC7PJMcmS/YdYqkMfqo1wJDr5+SmEvI6DiHpjSCBT0wWwlCrNh71T72GMtyeFLIaifU30sPcm3YIcXszQPhpqWE8bZ5wQLVgKEaj9nBsGFBR9NA8G1pXF3ELog11sVayCFfWekdW4iuFrH8HQmh69loheaRIAwBLP8CSEVCcTbj7rKzE438CqjBcPHK3LGoYQ9fJATSqiJESUmwNbpsFpNBTQTHdaphnsguC4sWj/cdanbWN9iNV0RT7IUkbcN18EkFmuYWLXgvMwM+iEPeFKaFAUbi4/wUDcabTLpNsjTZJBMZxD+kL2iQwHXIYGzjAh2g1inPS2sAaRYp9hoZ0D/YrbYVLB6UTKjlRY80DvzEqTgn3fa6dw3+VwxIIRvSut4gkmTeqcJm8vZh39UdABjAnd6LxjIMDnzHGVhW2SojP7scLEit1ml55xAipl520Qzr39f3CRNVxjCSUsYmxyLCaUY+45luL1jGTlk70aw2+Eg0gpWi5oJkUxwfKhcV9CRlrejFMTSkwilkl2jgACaXKi5TSM6crcu+DX2dO+ZEJIqhdEOXm8uS5UPuVQETf9B21wpqOPh2I0KTqARt0V3LAchZPGwDM79xqBh43u5v8G4r8bahf5oaitDmC3MWKWCMHvgUwgwW/XDJe1H9VUfdQIdGwh7+iNQWx7MqliOKuDft3z4r/m9iT+5VXyMwjCG5uITJs1ux+4eWFD80grj7KgvIDsDCkmLolTVCrE2fEFpgclnSpqRw9OfNea+o1IMh2DQl5Sg8tAFRshX/+x5asI00WW57tOGHDBH23eItJY4dqP5SMA7Fcmh2JJyFebhaD4GvXYb0yJvgawvLDOiY5Sc6YbbHFZn8mAAy0xqcQWFXZguuNUs25tegceJZJMtrSRhwOC5SuhxTLfCaS0d9toDU9/tbu2OAYKk+bIqBR2tJ7vTlBa0UlR4g/wCzp7qqNDWjmCdoWUro5QMCmM/5dZPV+D1I7bhoTI+C+aX+C7PlnmckeAexvL0it2wCHGhL58Fgd02z3yoB5ld8fdS1ZBNVqVHrL9dsB3AwdEH9reItzLUKOv0i1hprOOtkNUC2cet18R9TcceU8E7im1ybvpKv0vS08R6MjoMDEOj+sDk8sOXLA0I5/tdHnjnc6nUYXwdBH0KGG5RPFsWVgHWbjqZGjlz2MwuOI6EeDwHhiCMN0mxIzBeBvuitMNveD3FIyqqpKDhOBcUdAX9ltOEXhBv7E5lruNYCcdRC4BR2uDtHwYtZqVDTDBGXAugWmvckB6az+jAp4eACs144V+XJa6gJfcdx5xizVI9j0JwEphW6xtdusgU6PVutjpj7f9bBtMg4YRetMcbiaiJlgyV5oWjwlA5I0Hl2TKUKTdr9jQx3QdbAnlCd4PZiIxBF+p3E9WALfrr7mHGRlV2iJGzPkKi9SBr0SFCkYt2fp3aQMT8hUCYFcOc2LRTAKolaArwNzET67qbR5bbAlt1lzRMzGg3R55i+UPkdNj1FQgGx6EEMConkcnftiDc2KWkSiXGdDNvscpoaV7fGPz16TAjIP5prDSroxAMchUz+lAWzGtLNMJPHtBcd2tUpt/htjOKtDhCCWZZtO70NHOpyGsLhmXVqHDh3KZ1PLGKe5wRKpqAwW0NqiF9mHR1tPg8RooZRqtYsIAEvc68c6F8mAFQhCfPEOjDMm0HrXVZhY+4WEEcxbPAYtkv2LACEGqH62Xs/D/el6YiElGJDgAAAABJRU5ErkJggg==" width="44" height="44" alt="" class="w-11 h-11 rounded-full ring-1 ring-[var(--powder)]">
+      <span class="serif text-[1.7rem] font-bold leading-none tracking-tight">Зефир</span>
+    </a>
+    <nav class="hidden lg:flex items-center gap-8" aria-label="Основная навигация">
+      <a class="nav-link" href="#services">Услуги</a>
+      <a class="nav-link" href="#atmosphere">Атмосфера</a>
+      <a class="nav-link" href="#reviews">Отзывы</a>
+      <a class="nav-link" href="#contacts">Контакты</a>
+    </nav>
+    <div class="flex items-center gap-3">
+      <a href="tel:+79524861515" class="hidden md:inline text-sm font-semibold whitespace-nowrap hover:text-rose-deep transition-colors">+7 (952) 486-15-15</a>
+      <a href="#booking" class="btn btn-primary !py-2.5 !px-4 sm:!px-5 !text-[.82rem]">Записаться<span class="hidden sm:inline">&nbsp;онлайн</span></a>
+      <button id="menuBtn" class="lg:hidden p-2 -mr-2" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileNav">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav id="mobileNav" hidden class="lg:hidden pb-4" aria-label="Мобильная навигация">
+    <div class="wrap flex flex-col gap-1">
+      <a class="py-2.5 border-t border-[var(--line)]" href="#services">Услуги</a>
+      <a class="py-2.5 border-t border-[var(--line)]" href="#atmosphere">Атмосфера</a>
+      <a class="py-2.5 border-t border-[var(--line)]" href="#reviews">Отзывы</a>
+      <a class="py-2.5 border-t border-[var(--line)]" href="#contacts">Контакты</a>
+      <a class="py-2.5 border-t border-[var(--line)] font-semibold" href="tel:+79524861515">+7 (952) 486-15-15</a>
+    </div>
+  </nav>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="relative overflow-hidden">
+    <div class="wrap grid lg:grid-cols-[1.1fr_.9fr] gap-10 lg:gap-6 items-center py-12 sm:py-16 lg:py-20">
+      <div>
+        <div class="rise inline-flex items-center gap-2 bg-blush border border-[var(--powder)] rounded-full px-4 py-1.5 text-[.8rem] font-medium">
+          <span class="star">★</span><span>4.8 на Яндекс Картах • Великий Новгород</span>
+        </div>
+        <h1 class="rise d1 mt-6 text-[2.7rem] sm:text-6xl lg:text-[4.4rem] leading-[1.02] font-semibold">
+          Преображение, после которого <em class="font-medium text-rose-deep">хочется улыбаться</em> своему отражению
+        </h1>
+        <p class="rise d2 mt-6 max-w-xl text-[1.05rem] text-[var(--ink-soft)]">
+          Маникюр, педикюр и уход за лицом без спешки. Пока мастер работает, вам несут свежий кофе, а к нему зефир. Студия на шестом этаже в центре города.
+        </p>
+        <div class="rise d3 mt-8 flex flex-wrap gap-3">
+          <a href="#booking" class="btn btn-primary">Записаться онлайн</a>
+          <a href="#services" class="btn btn-ghost">Смотреть цены</a>
+        </div>
+        <ul class="rise d4 mt-9 flex flex-wrap gap-2.5" aria-label="Преимущества">
+          <li class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>Стерильность по СанПиН</li>
+          <li class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.5" cy="10" r="1.6"/><circle cx="10.5" cy="6.5" r="1.6"/><circle cx="15" cy="6.5" r="1.6"/><circle cx="18.5" cy="10" r="1.6"/><path d="M8 17c0-2.6 2-4.5 4-4.5s4 1.9 4 4.5c0 1.8-1.6 2.5-4 2.5s-4-.7-4-2.5z"/></svg>Dog-friendly</li>
+          <li class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>Работаем до 22:00</li>
+          <li class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M10 16V8h3a2.5 2.5 0 010 5h-3"/></svg>Удобная парковка у здания</li>
+        </ul>
+      </div>
+
+      <!-- marshmallow composition -->
+      <div class="relative mx-auto w-full max-w-[460px] aspect-[5/5.2] rise d2" aria-hidden="true">
+        <div class="absolute inset-[6%_4%_4%_8%] rounded-[46%_54%_48%_52%/42%_44%_56%_58%] bg-gradient-to-br from-powder via-[#FBE5EC] to-white"></div>
+        <div class="mallow pink float-a" style="--r:-8deg; width:46%; height:34%; left:12%; top:16%; transform:rotate(-8deg)"></div>
+        <div class="mallow white float-b" style="--r:6deg; width:44%; height:33%; right:8%; top:30%; transform:rotate(6deg)"></div>
+        <div class="mallow deep float-a" style="--r:-3deg; width:40%; height:30%; left:22%; bottom:14%; transform:rotate(-3deg); animation-delay:-3s"></div>
+        <svg class="absolute float-b" style="right:14%; top:9%; width:44px; color:var(--gold)" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.5l2.3 7.2 7.2 2.3-7.2 2.3L12 20.5l-2.3-7.2L2.5 11l7.2-2.3z"/></svg>
+        <svg class="absolute float-a" style="left:6%; bottom:30%; width:22px; color:var(--gold)" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.5l2.3 7.2 7.2 2.3-7.2 2.3L12 20.5l-2.3-7.2L2.5 11l7.2-2.3z"/></svg>
+        <div class="absolute right-[2%] bottom-[8%] bg-white rounded-2xl border border-[var(--line)] shadow-[0_18px_34px_-22px_rgba(178,78,110,.7)] px-4 py-3 text-left">
+          <p class="text-[.7rem] uppercase tracking-[.14em] text-[var(--ink-soft)]">К каждой записи</p>
+          <p class="serif text-xl font-semibold leading-tight">кофе и зефир</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="py-14 sm:py-20">
+    <div class="wrap">
+      <div class="max-w-2xl">
+        <p class="eyebrow">Услуги и цены</p>
+        <h2 class="mt-3 text-4xl sm:text-5xl font-semibold leading-[1.05]">Прайс-лист студии</h2>
+        <p class="mt-4 text-[var(--ink-soft)]">Цены указаны ориентировочно. Точную стоимость мастер назовёт до начала процедуры.</p>
+      </div>
+
+      <div class="mt-8 flex flex-wrap gap-2.5" role="tablist" aria-label="Категории услуг" id="tabs"></div>
+
+      <div class="card mt-6 px-5 sm:px-9 py-3 sm:py-5">
+        <div id="priceList" role="tabpanel" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ATMOSPHERE / PERKS -->
+  <section id="atmosphere" class="py-14 sm:py-20 -mx-[max(16px,env(safe-area-inset-left,0px))] px-[max(16px,env(safe-area-inset-left,0px))] bg-blush">
+    <div class="wrap">
+      <div class="max-w-2xl">
+        <p class="eyebrow">Атмосфера</p>
+        <h2 class="mt-3 text-4xl sm:text-5xl font-semibold leading-[1.05]">Здесь не торопят и не шумят</h2>
+      </div>
+      <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <article class="perk card p-6">
+          <div class="w-12 h-12 rounded-2xl bg-blush text-rose-deep grid place-items-center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></div>
+          <h3 class="mt-5 text-2xl font-semibold">Стерильность</h3>
+          <p class="mt-2 text-sm text-[var(--ink-soft)]">Работаем по СанПиН: инструменты проходят обработку, расходники одноразовые или персональные.</p>
+        </article>
+        <article class="perk card p-6">
+          <div class="w-12 h-12 rounded-2xl bg-blush text-rose-deep grid place-items-center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.6-7 10-7 10z"/></svg></div>
+          <h3 class="mt-5 text-2xl font-semibold">Бережный подход</h3>
+          <p class="mt-2 text-sm text-[var(--ink-soft)]">Мастер объясняет, что и зачем делает, и не уговаривает на лишнее.</p>
+        </article>
+        <article class="perk card p-6">
+          <div class="w-12 h-12 rounded-2xl bg-blush text-rose-deep grid place-items-center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9h11v5a4 4 0 01-4 4H9a4 4 0 01-4-4V9z"/><path d="M16 10h1.5a2.5 2.5 0 010 5H16"/><path d="M8 3c0 1.5 1.5 1.5 1.5 3M12 3c0 1.5 1.5 1.5 1.5 3"/></svg></div>
+          <h3 class="mt-5 text-2xl font-semibold">Сервис</h3>
+          <p class="mt-2 text-sm text-[var(--ink-soft)]">Кофе, чай, сладости и зефир. Есть Wi-Fi, так что время в кресле можно занять чем угодно.</p>
+        </article>
+        <article class="perk card p-6">
+          <div class="w-12 h-12 rounded-2xl bg-blush text-rose-deep grid place-items-center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M12 3v18M9 9l-1.5-1.5L9 6M15 6l1.5 1.5L15 9M9 18l-1.5-1.5L9 15M15 15l1.5 1.5L15 18"/></svg></div>
+          <h3 class="mt-5 text-2xl font-semibold">Доступность</h3>
+          <p class="mt-2 text-sm text-[var(--ink-soft)]">Есть лифт и парковка. Можно прийти с собакой, мы дружим с питомцами.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section id="reviews" class="py-14 sm:py-20">
+    <div class="wrap">
+      <div class="flex flex-wrap items-end justify-between gap-6">
+        <div class="max-w-2xl">
+          <p class="eyebrow">Отзывы</p>
+          <h2 class="mt-3 text-4xl sm:text-5xl font-semibold leading-[1.05]">Что говорят гости</h2>
+        </div>
+        <div class="flex items-center gap-4">
+          <p class="serif text-6xl font-bold leading-none">4.8</p>
+          <div>
+            <p class="star text-xl tracking-wider" aria-label="Рейтинг 4.8 из 5">★★★★★</p>
+            <p class="text-sm text-[var(--ink-soft)]">29 оценок на Яндекс Картах</p>
+          </div>
+        </div>
+      </div>
+
+      <div id="reviewGrid" class="mt-10 grid md:grid-cols-3 gap-5"></div>
+
+      <div class="mt-8">
+        <a class="btn btn-ghost" target="_blank" rel="noopener" href="https://yandex.ru/maps/?text=%D0%97%D0%B5%D1%84%D0%B8%D1%80%20%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%B8%D0%B9%20%D0%9D%D0%BE%D0%B2%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%20%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%B0%D1%8F%20%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D1%81%D0%BA%D0%B0%D1%8F%20130">Все отзывы на Яндекс Картах</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTS + BOOKING -->
+  <section id="contacts" class="py-14 sm:py-20 -mx-[max(16px,env(safe-area-inset-left,0px))] px-[max(16px,env(safe-area-inset-left,0px))] bg-gradient-to-b from-blush to-milk">
+    <div class="wrap grid lg:grid-cols-[.85fr_1.15fr] gap-10 lg:gap-14">
+      <div>
+        <p class="eyebrow">Контакты</p>
+        <h2 class="mt-3 text-4xl sm:text-5xl font-semibold leading-[1.05]">Приходите на кофе и зефир</h2>
+        <dl class="mt-8 space-y-6 text-[.97rem]">
+          <div>
+            <dt class="text-xs uppercase tracking-[.14em] text-[var(--ink-soft)]">Адрес</dt>
+            <dd class="mt-1 font-medium">г. Великий Новгород, ул. Большая Санкт-Петербургская, 130, эт. 6, каб. 16</dd>
+            <dd class="mt-1"><a class="underline decoration-[var(--gold)] underline-offset-4 hover:text-rose-deep" target="_blank" rel="noopener" href="https://yandex.ru/maps/?text=%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%B8%D0%B9%20%D0%9D%D0%BE%D0%B2%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%2C%20%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%B0%D1%8F%20%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D1%81%D0%BA%D0%B0%D1%8F%20130">Открыть на Яндекс Картах</a></dd>
+          </div>
+          <div>
+            <dt class="text-xs uppercase tracking-[.14em] text-[var(--ink-soft)]">Режим работы</dt>
+            <dd class="mt-1 font-medium">Работаем до 22:00</dd>
+          </div>
+          <div>
+            <dt class="text-xs uppercase tracking-[.14em] text-[var(--ink-soft)]">Телефон</dt>
+            <dd class="mt-1 flex flex-wrap items-center gap-3">
+              <a href="tel:+79524861515" class="serif text-3xl font-bold hover:text-rose-deep transition-colors" id="phoneText">+7 (952) 486-15-15</a>
+              <button type="button" id="copyPhone" class="text-xs font-semibold border border-[var(--powder)] bg-white rounded-full px-3 py-1.5 hover:bg-powder transition-colors">Скопировать</button>
+            </dd>
+          </div>
+          <div>
+            <dt class="text-xs uppercase tracking-[.14em] text-[var(--ink-soft)]">Мы во ВКонтакте</dt>
+            <dd class="mt-1"><a class="underline decoration-[var(--gold)] underline-offset-4 hover:text-rose-deep" target="_blank" rel="noopener" href="https://vk.com/search?c%5Bsection%5D=communities&c%5Bq%5D=%D0%97%D0%B5%D1%84%D0%B8%D1%80%20%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%B8%D0%B9%20%D0%9D%D0%BE%D0%B2%D0%B3%D0%BE%D1%80%D0%BE%D0%B4">Найти студию «Зефир» во ВК</a></dd>
+          </div>
+        </dl>
+      </div>
+
+      <div id="booking" class="card p-6 sm:p-9 shadow-[0_30px_50px_-34px_rgba(178,78,110,.6)]">
+        <h3 class="text-3xl sm:text-4xl font-semibold">Записаться онлайн</h3>
+        <p class="mt-2 text-sm text-[var(--ink-soft)]">Выберите услугу и удобное время. Администратор подтвердит запись по телефону.</p>
+
+        <form id="bookForm" class="mt-7 grid sm:grid-cols-2 gap-5" novalidate>
+          <div class="field sm:col-span-2">
+            <label for="service">Услуга</label>
+            <select id="service" class="input" required></select>
+          </div>
+          <div class="field">
+            <label for="date">Дата</label>
+            <input id="date" type="date" class="input" required>
+          </div>
+          <div class="field">
+            <label for="time">Время</label>
+            <input id="time" type="time" class="input" max="21:00" required>
+          </div>
+          <div class="field">
+            <label for="name">Имя</label>
+            <input id="name" type="text" class="input" placeholder="Как к вам обращаться" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="phone">Телефон</label>
+            <input id="phone" type="tel" class="input" placeholder="+7 (___) ___-__-__" autocomplete="tel" inputmode="tel" required>
+          </div>
+          <label class="paw sm:col-span-2" for="pet">
+            <input id="pet" type="checkbox">
+            <span class="text-sm font-medium">Приду с питомцем 🐾</span>
+          </label>
+          <p id="formError" class="sm:col-span-2 text-sm text-[#C0392B]" role="alert" hidden></p>
+          <div class="sm:col-span-2">
+            <button type="submit" class="btn btn-primary w-full sm:w-auto">Сформировать заявку</button>
+          </div>
+        </form>
+
+        <div id="bookResult" hidden class="mt-2">
+          <div class="rounded-2xl bg-blush border border-[var(--powder)] p-5">
+            <p class="serif text-2xl font-semibold">Заявка готова</p>
+            <p class="mt-1 text-sm text-[var(--ink-soft)]">Она пока не отправлена. Позвоните по номеру +7 (952) 486-15-15 или напишите нам во ВКонтакте и пришлите этот текст.</p>
+            <pre id="bookText" class="mt-4 whitespace-pre-wrap text-sm bg-white border border-[var(--line)] rounded-xl p-4 font-sans"></pre>
+            <div class="mt-4 flex flex-wrap gap-3">
+              <button type="button" id="copyBook" class="btn btn-primary !py-2.5">Скопировать заявку</button>
+              <button type="button" id="editBook" class="btn btn-ghost !py-2.5">Изменить</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="border-t border-[var(--line)] py-8 text-sm text-[var(--ink-soft)]">
+  <div class="wrap flex flex-wrap items-center justify-between gap-3">
+    <p class="serif text-xl font-bold text-[var(--ink)]">Зефир</p>
+    <p>Студия красоты • Великий Новгород • ул. Большая Санкт-Петербургская, 130</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  /* ---- Data: edit prices and reviews here ---- */
+  var CATEGORIES = [
+    { id: 'nails', label: 'Ногтевой сервис' },
+    { id: 'cosmo', label: 'Косметология' },
+    { id: 'edu', label: 'Обучение' }
+  ];
+  var PRICES = [
+    { cat: 'nails', name: 'Маникюр', note: 'Аппаратный или комбинированный, без покрытия', price: 1800, from: true },
+    { cat: 'nails', name: 'Маникюр с покрытием', note: 'Гель-лак, снятие и уход', price: 2500, from: true },
+    { cat: 'nails', name: 'Педикюр', note: 'Аппаратная обработка стоп', price: 2800, from: true },
+    { cat: 'nails', name: 'Педикюр с покрытием', note: 'Гель-лак, снятие и уход', price: 3500, from: true },
+    { cat: 'cosmo', name: 'Альгинатная маска', note: 'Увлажнение и успокоение кожи', price: 400, from: true },
+    { cat: 'cosmo', name: 'Массаж лица', note: 'Классический или лимфодренажный', price: 1200, from: true },
+    { cat: 'cosmo', name: 'Уходовая процедура для лица', note: 'Очищение, тонизация, маска, крем', price: 1800, from: true },
+    { cat: 'cosmo', name: 'Массаж шеи и плеч', note: 'Снимает напряжение после рабочего дня', price: 1500, from: true },
+    { cat: 'edu', name: 'Курс маникюра и педикюра', note: 'С нуля или для практикующих мастеров', price: null },
+    { cat: 'edu', name: 'Курс по уходу за лицом', note: 'Теория и практика на моделях', price: null },
+    { cat: 'edu', name: 'Индивидуальное обучение', note: 'Программа под ваш запрос', price: null }
+  ];
+  var REVIEWS = [
+    { name: 'Мария Абрамова', text: '' },
+    { name: 'Елена Каюкова', text: '' },
+    { name: 'Виола Полякова', text: '' }
+  ];
+
+  /* ---- helpers ---- */
+  function el(tag, cls, text) { var n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; }
+  function fmt(p) { return p.price == null ? 'по запросу' : (p.from ? 'от ' : '') + String(p.price).replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' ₽'; }
+  function copyText(text, btn, done) {
+    var orig = btn.textContent;
+    function ok() { btn.textContent = done; setTimeout(function () { btn.textContent = orig; }, 1800); }
+    function fallback() {
+      var ta = document.createElement('textarea'); ta.value = text; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); ok(); } catch (e) { btn.textContent = 'Выделите и скопируйте'; }
+      document.body.removeChild(ta);
+    }
+    try { navigator.clipboard.writeText(text).then(ok, fallback); } catch (e) { fallback(); }
+  }
+
+  /* ---- mobile menu ---- */
+  var menuBtn = document.getElementById('menuBtn'), mobileNav = document.getElementById('mobileNav');
+  menuBtn.addEventListener('click', function () {
+    var open = mobileNav.hidden; mobileNav.hidden = !open; menuBtn.setAttribute('aria-expanded', String(open));
+  });
+  mobileNav.addEventListener('click', function (e) { if (e.target.tagName === 'A') { mobileNav.hidden = true; menuBtn.setAttribute('aria-expanded', 'false'); } });
+
+  /* ---- price list ---- */
+  var tabsEl = document.getElementById('tabs'), listEl = document.getElementById('priceList'), serviceSel = document.getElementById('service');
+  var currentCat = 'nails';
+  /* Initial render goes first, each part isolated, so an error elsewhere cannot leave the lists empty. */
+  [renderTabs, renderList, fillServices, renderReviews].forEach(function (fn) { try { fn(); } catch (e) { if (window.console) console.error(e); } });
+  function renderTabs() {
+    tabsEl.textContent = '';
+    CATEGORIES.forEach(function (c) {
+      var b = el('button', 'tab', c.label); b.type = 'button'; b.setAttribute('role', 'tab'); b.setAttribute('aria-selected', String(c.id === currentCat));
+      b.addEventListener('click', function () { currentCat = c.id; renderTabs(); renderList(); });
+      tabsEl.appendChild(b);
+    });
+  }
+  function renderList() {
+    listEl.textContent = '';
+    var wrap = el('div', 'fade-swap');
+    PRICES.forEach(function (p, i) {
+      if (p.cat !== currentCat) return;
+      var row = el('div', 'price-row');
+      var left = el('div'); left.appendChild(el('p', 'font-semibold', p.name)); left.appendChild(el('p', 'text-sm text-[var(--ink-soft)]', p.note));
+      var price = el('span', 'price', fmt(p));
+      var pick = el('button', 'pick', 'Выбрать'); pick.type = 'button';
+      pick.addEventListener('click', function () { selectService(i); });
+      row.appendChild(left); row.appendChild(price); row.appendChild(pick);
+      wrap.appendChild(row);
+    });
+    listEl.appendChild(wrap);
+  }
+  function fillServices() {
+    serviceSel.textContent = '';
+    var ph = el('option', null, 'Выберите услугу'); ph.value = ''; serviceSel.appendChild(ph);
+    CATEGORIES.forEach(function (c) {
+      var g = document.createElement('optgroup'); g.label = c.label;
+      PRICES.forEach(function (p, i) {
+        if (p.cat !== c.id) return;
+        var o = el('option', null, p.name + ' — ' + fmt(p)); o.value = String(i); g.appendChild(o);
+      });
+      serviceSel.appendChild(g);
+    });
+  }
+  function selectService(i) {
+    serviceSel.value = String(i); resetResult();
+    document.getElementById('booking').scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' });
+    setTimeout(function () { try { serviceSel.focus({ preventScroll: true }); } catch (e) { serviceSel.focus(); } }, 450);
+  }
+
+  /* ---- reviews ---- */
+  function renderReviews() {
+    var grid = document.getElementById('reviewGrid'); grid.textContent = '';
+    REVIEWS.forEach(function (r) {
+      var card = el('figure', 'card p-6 flex flex-col gap-4');
+      var head = el('div', 'flex items-center gap-3');
+      var initials = r.name.split(' ').map(function (w) { return w.charAt(0); }).join('');
+      head.appendChild(el('span', 'w-11 h-11 rounded-full bg-powder grid place-items-center serif text-lg font-bold', initials));
+      head.appendChild(el('figcaption', 'font-semibold', r.name));
+      card.appendChild(head);
+      if (r.text) card.appendChild(el('blockquote', 'text-[.95rem] leading-relaxed', '«' + r.text + '»'));
+      else card.appendChild(el('p', 'text-sm text-[var(--ink-soft)] italic', 'Читайте отзыв на Яндекс Картах.'));
+      grid.appendChild(card);
+    });
+  }
+
+  /* ---- booking form ---- */
+  var form = document.getElementById('bookForm'), result = document.getElementById('bookResult'), errEl = document.getElementById('formError');
+  var dateEl = document.getElementById('date');
+  (function () { var d = new Date(); d.setMinutes(d.getMinutes() - d.getTimezoneOffset()); dateEl.min = d.toISOString().slice(0, 10); })();
+  function resetResult() { result.hidden = true; form.hidden = false; }
+  function setErr(msg, field) { errEl.textContent = msg; errEl.hidden = !msg; form.querySelectorAll('.input').forEach(function (n) { n.classList.remove('invalid'); }); if (field) { field.classList.add('invalid'); field.focus(); } }
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var f = { service: serviceSel, date: dateEl, time: document.getElementById('time'), name: document.getElementById('name'), phone: document.getElementById('phone') };
+    if (!f.service.value) return setErr('Выберите услугу.', f.service);
+    if (!f.date.value) return setErr('Укажите дату.', f.date);
+    if (!f.time.value) return setErr('Укажите время.', f.time);
+    if (f.time.value > '21:00') return setErr('Мы работаем до 22:00, выберите время не позже 21:00.', f.time);
+    if (!f.name.value.trim()) return setErr('Напишите, как к вам обращаться.', f.name);
+    if (f.phone.value.replace(/\D/g, '').length < 10) return setErr('Проверьте номер телефона: в нём должно быть не меньше 10 цифр.', f.phone);
+    setErr('');
+    var p = PRICES[+f.service.value];
+    var dp = f.date.value.split('-').reverse().join('.');
+    var text = ['Заявка в студию «Зефир»', 'Услуга: ' + p.name + ' (' + fmt(p) + ')', 'Дата: ' + dp, 'Время: ' + f.time.value,
+      'Имя: ' + f.name.value.trim(), 'Телефон: ' + f.phone.value.trim(), 'Приду с питомцем: ' + (document.getElementById('pet').checked ? 'да' : 'нет')].join('\n');
+    document.getElementById('bookText').textContent = text;
+    form.hidden = true; result.hidden = false;
+  });
+  document.getElementById('copyBook').addEventListener('click', function (e) { copyText(document.getElementById('bookText').textContent, e.currentTarget, 'Скопировано'); });
+  document.getElementById('editBook').addEventListener('click', resetResult);
+  document.getElementById('copyPhone').addEventListener('click', function (e) { copyText('+7 (952) 486-15-15', e.currentTarget, 'Скопировано'); });
+
+})();
+</script>
+
+</body></html>
